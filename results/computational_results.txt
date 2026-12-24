@@ -1,0 +1,28 @@
+n  |V| |E|  MaxCut nu2  Z(n) | #opt  /swap  /D_n+swap  orbit sizes
+5    5   5      4     1     1 |   10     5        1     [10]
+6    9  15     12     3     3 |    6     3        1     [6]
+7   14  35     26     9     9 |   70    35        4     [14, 14, 14, 28]
+8   20  70     52    18    18 |    8     4        1     [8]
+9   27 126     90    36    36 |  288   144        9     [18, 18, 36, 36, 36, 36, 36, 36, 36]
+
+Chord-length profiles over ALL optimal colourings (up to a global page swap)
+n=5: 2 distinct profile(s); d=2 on both pages in every optimum: True; Table 3 row is a real optimal profile: True
+n=6: 2 distinct profile(s); d=2 on both pages in every optimum: True; Table 3 row is a real optimal profile: True
+n=7: 12 distinct profile(s); d=2 on both pages in every optimum: True; Table 3 row is a real optimal profile: True
+n=8: 2 distinct profile(s); d=2 on both pages in every optimum: True; Table 3 row is a real optimal profile: True
+     ((2, (2, 4)), (3, (2, 3)), (4, (2, 2)), (5, (2, 1)), (6, (2, 0)))
+     ((2, (3, 3)), (3, (2, 3)), (4, (2, 2)), (5, (2, 1)), (6, (1, 1)))
+n=9: 37 distinct profile(s); d=2 on both pages in every optimum: True
+
+Simple rules (resulting crossing count; optimal = Z(n))
+Rule       n=5  n=6  n=7  n=8  n=9
+Parity       3    9   19   38   66
+Short-arc    3   11   21   48   76
+Threshold    3    9   21   40   76
+
+Spectral lower bounds on nu2 (adjacency / Laplacian), rounded up in brackets
+n=5: Z= 1  adjacency   0.477 [1]   Laplacian   0.477 [1]
+n=6: Z= 3  adjacency   2.068 [3]   Laplacian   1.500 [2]
+n=7: Z= 9  adjacency   5.738 [6]   Laplacian   3.621 [4]
+n=8: Z=18  adjacency  12.753 [13]   Laplacian   7.344 [8]
+n=9: Z=36  adjacency  24.676 [25]   Laplacian  13.355 [14]
